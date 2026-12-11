@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sophie | Honors Fabrication and Media Design Portfolio</title>
+  <meta name="description" content="Sophie's portfolio for her UCR honors fabrication and media design class: a laser cutout final project and weekly assignments.">
+  <style>
+    :root {
+      --mat: #1e4a43;
+      --mat-line: rgba(255, 255, 255, 0.07);
+      --paper: #f2f5f3;
+      --ink: #15201d;
+      --muted: #46544f;
+      --laser: #c4251d;
+      --laser-bright: #ff6a5e;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Gill Sans", "Gill Sans MT", "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      background-color: var(--mat);
+      /* Cutting-mat grid */
+      background-image:
+        linear-gradient(var(--mat-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--mat-line) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .wrap {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 4rem 1.25rem 3rem;
+    }
+
+    /* Header sits directly on the mat */
+    header { color: #fff; margin-bottom: 2.5rem; }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(3.5rem, 14vw, 6.5rem);
+      line-height: 0.95;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .bio {
+      margin: 0;
+      max-width: 36rem;
+      font-size: 1.1875rem;
+      color: #e3ede9;
+    }
+
+    /* Content panels */
+    section {
+      background: var(--paper);
+      border-radius: 4px;
+      padding: 1.75rem 1.5rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      margin: 0 0 1.25rem;
+      font-size: 1.5rem;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    /* Each project looks like a piece cut from the sheet: dashed red = cut line */
+    .piece {
+      border: 2px dashed var(--laser);
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem 1.2rem;
+      margin: 0 0 1rem;
+      background: #fff;
+    }
+
+    .piece:last-child { margin-bottom: 0; }
+
+    h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.1875rem;
+      line-height: 1.3;
+    }
+
+    .piece p {
+      margin: 0 0 0.75rem;
+      max-width: 38rem;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--laser);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 2px;
+    }
+
+    a:hover { color: #8f1812; }
+
+    a:focus-visible {
+      outline: 3px solid var(--ink);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    footer {
+      color: #c9dad4;
+      font-size: 0.9375rem;
+      padding-top: 0.5rem;
+    }
+
+    @media (max-width: 480px) {
+      .wrap { padding-top: 2.5rem; }
+      section { padding: 1.25rem 1rem 1rem; }
+      .piece { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <h1>Sophie</h1>
+      <p class="bio">
+        I am a Business Economics major at UCR. This is a place for me to share
+        the assignments I made in my honors fabrication and media design class.
+      </p>
+    </header>
+
+    <main>
+      <section aria-labelledby="final-project">
+        <h2 id="final-project">Final Project</h2>
+        <article class="piece">
+          <h3>Laser cutout process video</h3>
+          <p>A video explaining the process of creating a laser cutout.</p>
+          <a href="https://github.com/sophiebtw/Fabrication_Mediadesign_FinalProject">View the final project on GitHub</a>
+        </article>
+      </section>
+
+      <section aria-labelledby="weekly-work">
+        <h2 id="weekly-work">Weekly Work</h2>
+
+        <article class="piece">
+          <h3>Week 1: Design and textiles</h3>
+          <p>The initial laser cutout project we did in class, as well as a sewn cable management sock.</p>
+          <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-1-design-and-textil-sophiebtw.git">View Week 1 on GitHub</a>
+        </article>
+
+        <article class="piece">
+          <h3>Week 6: Creative code</h3>
+          <p>A basic video game made using a bare-bones game engine.</p>
+          <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-6-creative-code-ass-sophiebtw.git">View Week 6 on GitHub</a>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Honors fabrication and media design, University of California, Riverside.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
